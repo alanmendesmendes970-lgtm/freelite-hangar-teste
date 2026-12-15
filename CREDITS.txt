@@ -1,0 +1,4 @@
+Airplane model: “Freefire plane” by sxnneh.
+Source: https://sketchfab.com/3d-models/freefire-plane-eff06ad1c830441ea75280b1862b7db4
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+The supplied airplane.glb file is unmodified. The prototype applies runtime scale and orientation only.
